@@ -1,0 +1,241 @@
+{
+  "raw_shape": {
+    "records": 56269,
+    "variables": 79
+  },
+  "raw_year_range": [
+    1750,
+    2025
+  ],
+  "raw_entities": 259,
+  "raw_missing_pct_overall": 55.98,
+  "raw_missing_pct_top10": {
+    "share_global_cumulative_other_co2": 96.03,
+    "share_global_other_co2": 96.03,
+    "other_co2_per_capita": 94.93,
+    "cumulative_other_co2": 93.87,
+    "other_industry_co2": 93.87,
+    "consumption_co2_per_gdp": 92.1,
+    "consumption_co2_per_capita": 91.51,
+    "trade_co2": 91.38,
+    "trade_co2_share": 91.38,
+    "consumption_co2": 90.76
+  },
+  "inconsistent_formats": {
+    "country_names_with_extra_whitespace": 0,
+    "iso_codes_not_3_upper_letters": 0,
+    "year_not_integer": 0,
+    "action": "Trimmed whitespace, upper-cased ISO codes, cast year to integer."
+  },
+  "invalid_observations": {
+    "aggregate_rows_removed": 7788,
+    "aggregate_entities": [
+      "Africa",
+      "Africa (GCP)",
+      "Asia",
+      "Asia (GCP)",
+      "Asia (excl. China and India)",
+      "Central America (GCP)",
+      "Europe",
+      "Europe (GCP)",
+      "Europe (excl. EU-27)",
+      "Europe (excl. EU-28)",
+      "European Union (27)",
+      "European Union (28)",
+      "High-income countries",
+      "International aviation",
+      "International shipping",
+      "Kuwaiti Oil Fires",
+      "Kuwaiti Oil Fires (GCP)",
+      "Least developed countries (Jones et al.)",
+      "Low-income countries",
+      "Lower-middle-income countries",
+      "Middle East (GCP)",
+      "Non-OECD (GCP)",
+      "North America",
+      "North America (GCP)",
+      "North America (excl. USA)",
+      "OECD (GCP)",
+      "OECD (Jones et al.)",
+      "Oceania",
+      "Oceania (GCP)",
+      "Ryukyu Islands",
+      "Ryukyu Islands (GCP)",
+      "South America",
+      "South America (GCP)",
+      "Upper-middle-income countries",
+      "World"
+    ],
+    "kosovo_fix": "Assigned ISO code XKX so Kosovo is kept as a country.",
+    "note": "Aggregates would double count emissions if mixed with countries; World kept separately.",
+    "kuwait_1991_removed": {
+      "co2_mt": 493.064,
+      "co2_per_capita": 364.853,
+      "reason": "1991 Kuwaiti oil-well fires (war event), not representative national emissions."
+    },
+    "antarctica_rows_removed": 35
+  },
+  "duplicates": {
+    "exact_duplicate_rows": 0,
+    "duplicate_country_year_keys": 0
+  },
+  "window": {
+    "years": [
+      1990,
+      2024
+    ],
+    "rows_before": 48481,
+    "rows_after": 7840,
+    "reason": "Before 1990 many countries (e.g. ex-USSR states) did not exist and energy data is sparse; 2025 values are preliminary projections and lack energy data."
+  },
+  "incorrect_values": {
+    "negative_values_in_nonnegative_columns": {
+      "population": 0,
+      "gdp": 0,
+      "co2": 0,
+      "co2_per_capita": 0,
+      "coal_co2": 0,
+      "oil_co2": 0,
+      "gas_co2": 0,
+      "cement_co2": 0,
+      "flaring_co2": 0,
+      "primary_energy_consumption": 0,
+      "energy_per_capita": 0,
+      "methane": 0,
+      "nitrous_oxide": 0
+    },
+    "share_global_co2_outside_0_100": 0,
+    "co2_per_capita_inconsistent_with_co2_over_population_gt5pct": 19,
+    "fuel_components_exceed_total_co2": 0,
+    "per_capita_mismatch_explained": "All mismatches are micro-states (Niue, Tuvalu) whose CO2 (~0.004 Mt) is rounded to 3 decimals in the source; source per-capita kept.",
+    "action": "Negative values in non-negative columns set to missing; consistency checks recorded."
+  },
+  "missing_pct_after_window": {
+    "other_industry_co2": 79.37,
+    "consumption_co2": 46.4,
+    "gas_co2": 45.34,
+    "coal_co2": 37.97,
+    "co2_per_gdp": 30.7,
+    "gdp": 30.69,
+    "total_ghg": 10.76,
+    "methane": 10.76,
+    "flaring_co2": 10.16,
+    "nitrous_oxide": 9.87,
+    "primary_energy_consumption": 7.66,
+    "energy_per_capita": 7.66,
+    "cement_co2": 4.68,
+    "temperature_change_from_co2": 3.59,
+    "co2_growth_prct": 2.32,
+    "oil_co2": 2.19,
+    "co2_per_capita": 2.01,
+    "co2": 1.61,
+    "share_global_co2": 1.61,
+    "cumulative_co2": 1.61,
+    "population": 0.45,
+    "iso_code": 0.0,
+    "year": 0.0,
+    "country": 0.0
+  },
+  "rows_without_co2_dropped": 126,
+  "interpolated_values": {
+    "population": 0,
+    "gdp": 2,
+    "primary_energy_consumption": 0,
+    "energy_per_capita": 0
+  },
+  "missing_strategy": {
+    "co2": "Rows with no CO2 dropped (target variable).",
+    "population/gdp/energy": "Linear interpolation inside each country for gaps <= 3 years; edges not extrapolated.",
+    "gdp_2023_2024": "Not available in source; left missing and GDP-based charts use 1990-2022.",
+    "fuel_breakdown/ghg": "Left missing (not reported by source); never replaced with zero."
+  },
+  "continent_unmapped": [],
+  "outliers": {
+    "method": "IQR rule on co2_per_capita (Q3 + 1.5*IQR)",
+    "Q1": 0.731,
+    "Q3": 6.684,
+    "upper_fence": 15.615,
+    "outlier_rows": 457,
+    "outlier_countries": 23,
+    "top_outlier_countries_max_t_per_person": {
+      "Qatar": 72.6,
+      "Curacao": 40.0,
+      "Kuwait": 35.0,
+      "Trinidad and Tobago": 34.0,
+      "United Arab Emirates": 32.5,
+      "Luxembourg": 32.1,
+      "Bahrain": 29.8,
+      "Aruba": 29.3,
+      "Brunei": 27.3,
+      "Sint Maarten (Dutch part)": 25.9
+    },
+    "large_year_on_year_jumps_gt100pct": [
+      {
+        "country": "Aruba",
+        "year": 2000,
+        "co2": 2.4,
+        "co2_growth_prct": 192.3
+      },
+      {
+        "country": "Cambodia",
+        "year": 1990,
+        "co2": 1.3,
+        "co2_growth_prct": 203.5
+      },
+      {
+        "country": "Congo",
+        "year": 1994,
+        "co2": 3.4,
+        "co2_growth_prct": 189.8
+      },
+      {
+        "country": "Curacao",
+        "year": 1999,
+        "co2": 2.0,
+        "co2_growth_prct": 353.2
+      },
+      {
+        "country": "Curacao",
+        "year": 2000,
+        "co2": 5.0,
+        "co2_growth_prct": 149.5
+      },
+      {
+        "country": "Equatorial Guinea",
+        "year": 1994,
+        "co2": 1.2,
+        "co2_growth_prct": 1473.3
+      },
+      {
+        "country": "Laos",
+        "year": 2015,
+        "co2": 9.4,
+        "co2_growth_prct": 107.1
+      },
+      {
+        "country": "Mozambique",
+        "year": 2014,
+        "co2": 8.4,
+        "co2_growth_prct": 109.6
+      },
+      {
+        "country": "North Korea",
+        "year": 2017,
+        "co2": 69.7,
+        "co2_growth_prct": 103.6
+      },
+      {
+        "country": "Yemen",
+        "year": 2017,
+        "co2": 15.7,
+        "co2_growth_prct": 120.8
+      }
+    ],
+    "action": "Outliers are genuine (oil/gas producers, small islands) -> retained and flagged (is_outlier_pc); log scales used in charts so they do not hide the rest of the data."
+  },
+  "clean_shape": {
+    "records": 7678,
+    "variables": 29,
+    "countries": 220
+  }
+}

@@ -1,0 +1,30 @@
+variable,description,pandas_dtype,data_type,measurement_level,missing_pct
+country,Country name,str,Categorical,Nominal,0.0
+iso_code,ISO 3166-1 alpha-3 code,string,Categorical,Nominal,0.0
+year,Year of observation,Int64,Numeric,Interval,0.0
+population,Population (people),float64,Numeric,Ratio,0.4
+gdp,"Gross domestic product, int.-$ 2011 prices (Maddison)",float64,Numeric,Ratio,29.54
+co2,Annual fossil + industry CO2 emissions (million tonnes),float64,Numeric,Ratio,0.0
+co2_per_capita,CO2 per person (tonnes),float64,Numeric,Ratio,0.4
+co2_per_gdp,CO2 per unit GDP (kg per int.-$),float64,Numeric,Ratio,29.56
+co2_growth_prct,Annual % change in CO2,float64,Numeric,Ratio,0.72
+coal_co2,CO2 from coal (Mt),float64,Numeric,Ratio,36.95
+oil_co2,CO2 from oil (Mt),float64,Numeric,Ratio,0.59
+gas_co2,CO2 from gas (Mt),float64,Numeric,Ratio,44.44
+cement_co2,CO2 from cement (Mt),float64,Numeric,Ratio,3.2
+flaring_co2,CO2 from gas flaring (Mt),float64,Numeric,Ratio,8.69
+other_industry_co2,CO2 from other industry (Mt),float64,Numeric,Ratio,79.03
+share_global_co2,Share of world CO2 (%),float64,Numeric,Ratio,0.0
+cumulative_co2,Cumulative CO2 since 1750 (Mt),float64,Numeric,Ratio,0.0
+primary_energy_consumption,Primary energy use (TWh),float64,Numeric,Ratio,6.19
+energy_per_capita,Primary energy per person (kWh),float64,Numeric,Ratio,6.19
+methane,Methane emissions (Mt CO2-eq),float64,Numeric,Ratio,9.44
+nitrous_oxide,Nitrous oxide emissions (Mt CO2-eq),float64,Numeric,Ratio,8.56
+total_ghg,Total greenhouse gases incl. land use (Mt CO2-eq),float64,Numeric,Ratio,9.44
+consumption_co2,Consumption-based (trade-adjusted) CO2 (Mt),float64,Numeric,Ratio,45.53
+temperature_change_from_co2,Contribution to global warming from CO2 (°C),float64,Numeric,Interval,2.28
+gdp_per_capita,Derived: GDP per person (int.-$),float64,Numeric,Ratio,29.54
+continent,Derived: continent from ISO code,str,Categorical,Nominal,0.0
+decade,Derived: decade of year,str,Categorical,Ordinal,0.0
+emission_level,Derived: per-capita CO2 band,category,Categorical,Ordinal,0.4
+is_outlier_pc,Derived: IQR outlier flag on co2_per_capita,bool,Categorical,Nominal (binary),0.0

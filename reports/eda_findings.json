@@ -1,0 +1,474 @@
+{
+  "missing_pct_raw": {
+    "population": 21.6,
+    "gdp": 72.7,
+    "co2": 46.3,
+    "co2_per_capita": 51.6,
+    "coal_co2": 60.6,
+    "oil_co2": 53.7,
+    "gas_co2": 67.5,
+    "cement_co2": 31.7,
+    "flaring_co2": 70.8,
+    "primary_energy_consumption": 80.8,
+    "methane": 32.2,
+    "total_ghg": 32.2,
+    "consumption_co2": 90.8
+  },
+  "missing_pct_clean": {
+    "population": 0.4,
+    "gdp": 29.5,
+    "co2": 0.0,
+    "co2_per_capita": 0.4,
+    "coal_co2": 36.9,
+    "oil_co2": 0.6,
+    "gas_co2": 44.4,
+    "cement_co2": 3.2,
+    "flaring_co2": 8.7,
+    "primary_energy_consumption": 6.2,
+    "methane": 9.4,
+    "total_ghg": 9.4,
+    "consumption_co2": 45.5
+  },
+  "descriptive": {
+    "population": {
+      "count": 7647.0,
+      "mean": 30960557.81,
+      "std": 124630837.21,
+      "min": 1776.0,
+      "25%": 633293.5,
+      "median": 5409201.0,
+      "75%": 19663448.0,
+      "max": 1450935785.0,
+      "skewness": 9.07,
+      "kurtosis": 88.67,
+      "missing_%": 0.4
+    },
+    "gdp_per_capita": {
+      "count": 5410.0,
+      "mean": 14299.14,
+      "std": 16356.8,
+      "min": 361.19,
+      "25%": 2861.26,
+      "median": 8358.85,
+      "75%": 20263.15,
+      "max": 163531.4,
+      "skewness": 2.54,
+      "kurtosis": 11.68,
+      "missing_%": 29.54
+    },
+    "co2": {
+      "count": 7678.0,
+      "mean": 134.56,
+      "std": 670.23,
+      "min": 0.0,
+      "25%": 0.81,
+      "median": 6.72,
+      "75%": 51.75,
+      "max": 12401.11,
+      "skewness": 11.03,
+      "kurtosis": 145.2,
+      "missing_%": 0.0
+    },
+    "co2_per_capita": {
+      "count": 7647.0,
+      "mean": 4.93,
+      "std": 6.39,
+      "min": 0.0,
+      "25%": 0.73,
+      "median": 2.84,
+      "75%": 6.68,
+      "max": 72.61,
+      "skewness": 3.05,
+      "kurtosis": 14.81,
+      "missing_%": 0.4
+    },
+    "co2_per_gdp": {
+      "count": 5408.0,
+      "mean": 0.33,
+      "std": 0.32,
+      "min": 0.02,
+      "25%": 0.15,
+      "median": 0.24,
+      "75%": 0.39,
+      "max": 3.65,
+      "skewness": 3.66,
+      "kurtosis": 20.53,
+      "missing_%": 29.56
+    },
+    "energy_per_capita": {
+      "count": 7203.0,
+      "mean": 24109.64,
+      "std": 33555.27,
+      "min": 0.0,
+      "25%": 2733.45,
+      "median": 11569.51,
+      "75%": 32589.67,
+      "max": 318559.69,
+      "skewness": 2.9,
+      "kurtosis": 11.55,
+      "missing_%": 6.19
+    },
+    "share_global_co2": {
+      "count": 7678.0,
+      "mean": 0.44,
+      "std": 2.11,
+      "min": 0.0,
+      "25%": 0.0,
+      "median": 0.02,
+      "75%": 0.17,
+      "max": 32.26,
+      "skewness": 9.87,
+      "kurtosis": 110.76,
+      "missing_%": 0.0
+    },
+    "methane": {
+      "count": 6953.0,
+      "mean": 40.96,
+      "std": 123.51,
+      "min": 0.0,
+      "25%": 1.72,
+      "median": 9.58,
+      "75%": 27.35,
+      "max": 1590.67,
+      "skewness": 6.68,
+      "kurtosis": 52.94,
+      "missing_%": 9.44
+    },
+    "co2_growth_prct": {
+      "count": 7623.0,
+      "mean": 3.36,
+      "std": 23.49,
+      "min": -93.87,
+      "25%": -2.26,
+      "median": 1.98,
+      "75%": 7.03,
+      "max": 1473.3,
+      "skewness": 34.82,
+      "kurtosis": 2046.39,
+      "missing_%": 0.72
+    }
+  },
+  "freq_continent_latest": {
+    "Africa": 57,
+    "Asia": 52,
+    "Europe": 43,
+    "North America": 36,
+    "Oceania": 19,
+    "South America": 13
+  },
+  "freq_emission_level": {
+    "1990": {
+      "Very low (<1 t)": 75,
+      "Low (1\u20135 t)": 61,
+      "Medium (5\u201310 t)": 45,
+      "High (10\u201320 t)": 23,
+      "Very high (>20 t)": 9
+    },
+    "2024": {
+      "Very low (<1 t)": 55,
+      "Low (1\u20135 t)": 95,
+      "Medium (5\u201310 t)": 46,
+      "High (10\u201320 t)": 17,
+      "Very high (>20 t)": 6
+    }
+  },
+  "distribution_latest": {
+    "n": 219,
+    "mean": 4.47,
+    "median": 3.24,
+    "skew_raw": 2.37,
+    "skew_log": -0.72,
+    "shapiro_p_raw": 1.8741201094286043e-17,
+    "shapiro_p_log": 1.9742629776295286e-06
+  },
+  "boxplot_continent": {
+    "Asia": {
+      "median": 3.54,
+      "IQR": 7.68
+    },
+    "Europe": {
+      "median": 5.03,
+      "IQR": 2.41
+    },
+    "North America": {
+      "median": 4.86,
+      "IQR": 5.47
+    },
+    "Africa": {
+      "median": 0.52,
+      "IQR": 0.99
+    },
+    "South America": {
+      "median": 2.31,
+      "IQR": 1.73
+    },
+    "Oceania": {
+      "median": 2.69,
+      "IQR": 4.34
+    }
+  },
+  "kruskal_wallis_continent": {
+    "H": 81.08,
+    "p": 4.976276986822313e-16
+  },
+  "scatter_gdp_co2": {
+    "year": 2022,
+    "n": 164,
+    "slope_loglog": 1.048,
+    "r_loglog": 0.911,
+    "p": 2.3048150491124372e-64,
+    "spearman_rho": 0.897
+  },
+  "correlation_spearman": {
+    "GDP per person": {
+      "GDP per person": 1.0,
+      "CO\u2082 per person": 0.9,
+      "Energy per person": 0.94,
+      "CO\u2082 per GDP": 0.08,
+      "Population": -0.12,
+      "Total CO\u2082": 0.55,
+      "Methane": 0.05,
+      "CO\u2082 growth %": -0.36
+    },
+    "CO\u2082 per person": {
+      "GDP per person": 0.9,
+      "CO\u2082 per person": 1.0,
+      "Energy per person": 0.91,
+      "CO\u2082 per GDP": 0.47,
+      "Population": -0.2,
+      "Total CO\u2082": 0.33,
+      "Methane": 0.04,
+      "CO\u2082 growth %": -0.21
+    },
+    "Energy per person": {
+      "GDP per person": 0.94,
+      "CO\u2082 per person": 0.91,
+      "Energy per person": 1.0,
+      "CO\u2082 per GDP": 0.33,
+      "Population": -0.12,
+      "Total CO\u2082": 0.42,
+      "Methane": 0.03,
+      "CO\u2082 growth %": -0.24
+    },
+    "CO\u2082 per GDP": {
+      "GDP per person": 0.08,
+      "CO\u2082 per person": 0.47,
+      "Energy per person": 0.33,
+      "CO\u2082 per GDP": 1.0,
+      "Population": -0.03,
+      "Total CO\u2082": 0.32,
+      "Methane": 0.12,
+      "CO\u2082 growth %": 0.11
+    },
+    "Population": {
+      "GDP per person": -0.12,
+      "CO\u2082 per person": -0.2,
+      "Energy per person": -0.12,
+      "CO\u2082 per GDP": -0.03,
+      "Population": 1.0,
+      "Total CO\u2082": 0.81,
+      "Methane": 0.91,
+      "CO\u2082 growth %": -0.1
+    },
+    "Total CO\u2082": {
+      "GDP per person": 0.55,
+      "CO\u2082 per person": 0.33,
+      "Energy per person": 0.42,
+      "CO\u2082 per GDP": 0.32,
+      "Population": 0.81,
+      "Total CO\u2082": 1.0,
+      "Methane": 0.82,
+      "CO\u2082 growth %": -0.23
+    },
+    "Methane": {
+      "GDP per person": 0.05,
+      "CO\u2082 per person": 0.04,
+      "Energy per person": 0.03,
+      "CO\u2082 per GDP": 0.12,
+      "Population": 0.91,
+      "Total CO\u2082": 0.82,
+      "Methane": 1.0,
+      "CO\u2082 growth %": -0.14
+    },
+    "CO\u2082 growth %": {
+      "GDP per person": -0.36,
+      "CO\u2082 per person": -0.21,
+      "Energy per person": -0.24,
+      "CO\u2082 per GDP": 0.11,
+      "Population": -0.1,
+      "Total CO\u2082": -0.23,
+      "Methane": -0.14,
+      "CO\u2082 growth %": 1.0
+    }
+  },
+  "world": {
+    "co2_1990_gt": 22.78,
+    "co2_2024_gt": 38.65,
+    "pct_change": 69.7,
+    "covid_2020_change_pct": -5.3,
+    "coal_change_pct": 81.1,
+    "gas_change_pct": 110.4,
+    "oil_change_pct": 36.7,
+    "pop_1990_bn": 5.33,
+    "pop_2024_bn": 8.16,
+    "pc_1990": 4.28,
+    "pc_2024": 4.74
+  },
+  "top10": [
+    {
+      "country": "China",
+      "co2": 12401.11,
+      "share_global_co2": 32.09,
+      "co2_per_capita": 8.74
+    },
+    {
+      "country": "United States",
+      "co2": 4911.72,
+      "share_global_co2": 12.71,
+      "co2_per_capita": 14.22
+    },
+    {
+      "country": "India",
+      "co2": 3175.55,
+      "share_global_co2": 8.22,
+      "co2_per_capita": 2.19
+    },
+    {
+      "country": "Russia",
+      "co2": 1788.47,
+      "share_global_co2": 4.63,
+      "co2_per_capita": 12.35
+    },
+    {
+      "country": "Japan",
+      "co2": 969.62,
+      "share_global_co2": 2.51,
+      "co2_per_capita": 7.84
+    },
+    {
+      "country": "Iran",
+      "co2": 842.6,
+      "share_global_co2": 2.18,
+      "co2_per_capita": 9.2
+    },
+    {
+      "country": "Indonesia",
+      "co2": 791.92,
+      "share_global_co2": 2.05,
+      "co2_per_capita": 2.79
+    },
+    {
+      "country": "Saudi Arabia",
+      "co2": 630.76,
+      "share_global_co2": 1.63,
+      "co2_per_capita": 18.57
+    },
+    {
+      "country": "South Korea",
+      "co2": 584.77,
+      "share_global_co2": 1.51,
+      "co2_per_capita": 11.31
+    },
+    {
+      "country": "Germany",
+      "co2": 573.92,
+      "share_global_co2": 1.48,
+      "co2_per_capita": 6.79
+    }
+  ],
+  "top10_share_total": 69.0,
+  "fuel_share_latest_pct": {
+    "Coal": 40.6,
+    "Oil": 32.7,
+    "Gas": 20.6,
+    "Cement": 3.9,
+    "Flaring": 1.2,
+    "Other industry": 1.1
+  },
+  "continent_change": {
+    "Asia": {
+      "1990": 6.6,
+      "2024": 23.42,
+      "pct": 254.7
+    },
+    "Europe": {
+      "1990": 8.05,
+      "2024": 4.86,
+      "pct": -39.6
+    },
+    "North America": {
+      "1990": 6.0,
+      "2024": 6.11,
+      "pct": 1.8
+    },
+    "Africa": {
+      "1990": 0.66,
+      "2024": 1.52,
+      "pct": 129.9
+    },
+    "South America": {
+      "1990": 0.6,
+      "2024": 1.12,
+      "pct": 85.5
+    },
+    "Oceania": {
+      "1990": 0.31,
+      "2024": 0.43,
+      "pct": 39.4
+    }
+  },
+  "asia_share_latest_pct": 62.5,
+  "decoupled_countries": {
+    "n": 41,
+    "of": 163,
+    "examples": [
+      "Albania",
+      "Armenia",
+      "Austria",
+      "Azerbaijan",
+      "Belarus",
+      "Belgium",
+      "Bulgaria",
+      "Croatia",
+      "Cuba",
+      "Czechia",
+      "Denmark",
+      "Estonia",
+      "Finland",
+      "France",
+      "Georgia",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Italy",
+      "Jamaica",
+      "Japan",
+      "Kyrgyzstan",
+      "Latvia",
+      "Lithuania",
+      "Luxembourg",
+      "Malta",
+      "Netherlands",
+      "North Macedonia",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Russia",
+      "Serbia",
+      "Slovakia",
+      "Slovenia",
+      "Sweden",
+      "Switzerland",
+      "Tajikistan",
+      "United Kingdom",
+      "United States"
+    ]
+  },
+  "malaysia": {
+    "co2_1990": 54.7,
+    "co2_2024": 300.2,
+    "pc_1990": 3.07,
+    "pc_2024": 8.44,
+    "rank_latest": 19
+  }
+}
